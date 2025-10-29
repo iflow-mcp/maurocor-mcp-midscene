@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"MCPMidscene\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/mcp-midscene\"],\"env\":{\"OPENAI_API_KEY\":\"${OPENAI_API_KEY}\",\"MIDSCENE_MODEL_NAME\":\"${MIDSCENE_MODEL_NAME}\",\"MCP_SERVER_REQUEST_TIMEOUT\":\"${MCP_SERVER_REQUEST_TIMEOUT}\"},\"values\":{\"OPENAI_API_KEY\":{\"type\":\"string\",\"title\":\"OpenAI API Key\",\"description\":\"Your OpenAI API key for Midscene AI operations\",\"default\":\"\"},\"MIDSCENE_MODEL_NAME\":{\"type\":\"string\",\"description\":\"AI model to use for Midscene operations\",\"default\":\"gpt-4o-mini\"},\"MCP_SERVER_REQUEST_TIMEOUT\":{\"type\":\"string\",\"description\":\"Request timeout in milliseconds\",\"default\":\"800000\"}}}}}"
+}
